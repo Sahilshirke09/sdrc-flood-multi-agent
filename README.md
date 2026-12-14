@@ -140,10 +140,10 @@ $$\text{Priority Score} = (3 \times \text{Life Risk}) + (2 \times \text{People A
 ## 8. Execution Proof & Output Screenshots
 
 ### 8.1 CLI Multi-Agent Simulation (`python main.py`)
-![CLI Priority Allocation and R3 Message Trace](screenshots/cli_output.jpg)
+![CLI Priority Allocation and R3 Message Trace](screenshots/cli_output.png)
 
 ### 8.2 Streamlit District Collector Command Console — Overview (`streamlit run app.py`)
-![District Collector Command Dashboard Overview](screenshots/dashboard_top.jpg)
+![District Collector Command Dashboard Overview](screenshots/dashboard_top.png)
 
 ### 8.3 Streamlit District Collector Command Console — Audit Cards & Message Trace
-![District Collector Audit Cards and Inter-Agent Trace](screenshots/dashboard_details.jpg)
+![District Collector Audit Cards and Inter-Agent Trace](screenshots/dashboard_details.png)
